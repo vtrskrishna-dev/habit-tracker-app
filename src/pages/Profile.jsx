@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import Navbar from "../components/Navbar";
 function Profile() {
   const [name, setName] = useState(() => {
   const profile =

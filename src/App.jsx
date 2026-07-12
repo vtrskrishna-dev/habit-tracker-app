@@ -50,7 +50,7 @@ useEffect(() => {
         />
 
         <Route
-          path="/s ettings"
+          path="/settings"
           element={<Settings theme={theme} 
            setTheme={setTheme} />}
         />

@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { useState } from "react";
+import Navbar from "../components/Navbar";
 
 function Settings({ theme, setTheme }) {
   const [showThemes, setShowThemes] =
@@ -10,13 +11,7 @@ function Settings({ theme, setTheme }) {
 
       <h1>Settings</h1>
 
-      <nav className="navbar">
-        <Link to="/">Home</Link>
-        <Link to="/analytics">Analytics</Link>
-        <Link to="/settings">Settings</Link>
-        <Link to="/profile">Profile</Link>
-      </nav>
-
+      <Navbar />
       <h2>Theme</h2>
 
       <button
